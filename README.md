@@ -30,7 +30,7 @@ Taco Town is a small JavaScript project built to practice working with JSON data
 1. Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Kaif126/Taco-Town/tree/main
 ```
 
 2. Open the project folder.
